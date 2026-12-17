@@ -4,14 +4,12 @@
 
 Copyright © 2026 Monir Hasan. All rights reserved.
 
-- [Personal Website & Portfolio](https://monirimonetizeit.com/)
-- [Live Free URL Shortener](https://rent-girls.online/)
-- [Gravatar](https://gravatar.com/imonetizeitbd)
-- [GitHub](https://github.com/imonetizeitbd)
-- [Crunchbase](https://www.crunchbase.com/person/monir-hasan-d607)
-- [Google Knowledge Panel](https://www.google.com/search?kgmid=/g/11nr27v1wt)
-- Email: monir.hasan@imonetizeit.com
-
+- [![Live Free URL Shortener](https://img.shields.io/badge/Live%20Tool-URL%20Shortener-00C853?style=for-the-badge)](https://rent-girls.online/)
+- [![Portfolio](https://img.shields.io/badge/Portfolio-monirimonetizeit.com-0A66C2?style=for-the-badge)](https://monirimonetizeit.com/)
+- [![GitHub](https://img.shields.io/badge/GitHub-imonetizeitbd-181717?style=for-the-badge&logo=github)](https://github.com/imonetizeitbd)
+- [![Gravatar](https://img.shields.io/badge/Gravatar-Profile-1E8CBE?style=for-the-badge&logo=gravatar)](https://gravatar.com/imonetizeitbd)
+- [![Crunchbase](https://img.shields.io/badge/Crunchbase-Profile-0288D1?style=for-the-badge&logo=crunchbase)](https://www.crunchbase.com/person/monir-hasan-d607)
+- [![Google Knowledge Panel](https://img.shields.io/badge/Google-Knowledge%20Panel-4285F4?style=for-the-badge&logo=google)](https://www.google.com/search?kgmid=/g/11nr27v1wt)
 ---
 
 ## Getting Started
