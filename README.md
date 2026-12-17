@@ -4,7 +4,7 @@
 
 Copyright © 2026 Monir Hasan. All rights reserved.
 
-- [![Live PDF417 Generator](https://img.shields.io/badge/Live%20Tool-PDF417%20Generator-00C853?style=for-- the-badge)](https://pdf.monirhasan.online/)
+- [![Live PDF417 Generator](https://img.shields.io/badge/Live%20Tool-PDF417%20Generator-00C853?style=for--the-badge)](https://pdf.monirhasan.online/)
 - [![Portfolio](https://img.shields.io/badge/Portfolio-monirimonetizeit.com-0A66C2?style=for-the-badge)](https://monirimonetizeit.com/)
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-imonetizeitbd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imonetizeitbd)
 - [![GitHub](https://img.shields.io/badge/GitHub-imonetizeitbd-181717?style=for-the-badge&logo=github)](https://github.com/imonetizeitbd)
