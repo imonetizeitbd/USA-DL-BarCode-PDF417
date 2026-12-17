@@ -1,4 +1,20 @@
-```
+## Author & Copyright
+
+**Monir Hasan** — Sales Manager & Affiliate Specialist at **iMonetizeit**
+
+Copyright © 2026 Monir Hasan. All rights reserved.
+
+- [Personal Website & Portfolio](https://monirimonetizeit.com/)
+- [Live Free URL Shortener](https://rent-girls.online/)
+- [Gravatar](https://gravatar.com/imonetizeitbd)
+- [GitHub](https://github.com/imonetizeitbd)
+- [Crunchbase](https://www.crunchbase.com/person/monir-hasan-d607)
+- [Google Knowledge Panel](https://www.google.com/search?kgmid=/g/11nr27v1wt)
+- Email: monir.hasan@imonetizeit.com
+
+---
+
+## Getting Started
 
 The application will be available at `http://localhost:3000`.
 
@@ -59,13 +75,13 @@ Run validation to check:
 ```
 @<LF><RS><CR>ANSI <IIN><Version><Jurisdiction Version><Entries>
 DL<Offset><Length>
-DAQ<Customer ID / DL Number>
-DCS<Customer Family Name (Last Name)>
+DAQ<Customer / DL ID Number>
+DCS<Customer (Last Family Name Name)>
 DAC<Customer First Name>
 DAD<Customer Middle Name>
-DBB<Date of Birth>
-DBA<Document Expiration Date>
-DBD<Document Issue Date>
+DBB<Date Birth of>
+DBA<Document Date Expiration>
+DBD<Document Date Issue>
 ...
 ```
 
@@ -112,13 +128,6 @@ vercel
 npm run build
 netlify deploy --prod
 ```
-
-## Author & Connect
-
-**Md. Monir Hasan (Monir iMonetizeIt)**
-- Website: [monirimonetizeit.com](https://monirimonetizeit.com)
-- GitHub: [@imonetizeitbd](https://github.com/imonetizeitbd)
-- Email: ovimanerinku@gmail.com
 
 ## License
 
